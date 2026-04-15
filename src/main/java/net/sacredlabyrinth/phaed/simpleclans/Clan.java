@@ -1744,7 +1744,7 @@ public class Clan implements Serializable, Comparable<Clan> {
         ItemMeta itemMeta = banner.getItemMeta();
         if (itemMeta != null) {
             // hides the banner patterns from the lore (I don't know why it's called POTION_EFFECTS)
-            itemMeta.addItemFlags(ItemFlag.HIDE_POTION_EFFECTS);
+            itemMeta.addItemFlags(ItemFlag.HIDE_ADDITIONAL_TOOLTIP);
             itemMeta.setLore(null);
             itemMeta.setDisplayName(null);
             banner.setItemMeta(itemMeta);

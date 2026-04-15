@@ -173,7 +173,7 @@ public class SimpleClansExpansion extends PlaceholderExpansion implements Relati
                     }
                 }
             }
-            plugin.getLogger().warning(String.format("Placeholder %s not found", placeholder));
+            plugin.getLogger().fine(String.format("Placeholder %s not found", placeholder));
         }
         return "";
     }
