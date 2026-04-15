@@ -63,7 +63,7 @@ war-and-protection:
     land-sharing: true
     protection-providers:
         - Landlord4Provider
-        - WorldGuard6Provider
+        - WorldGuard7Provider
         - GriefPreventionProvider
     listeners:
         priority: HIGHEST
